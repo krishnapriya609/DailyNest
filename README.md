@@ -6,7 +6,7 @@ DailyNest is a web-based general store management website designed to help custo
 
 ## Live Demo
 
-🔗 **Live Website:** [https://dailynest-phi.vercel.app/]
+🔗 **Live Website:** https://dailynest-phi.vercel.app/
 
 ## Features
 
