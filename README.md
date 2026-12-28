@@ -48,83 +48,6 @@ DailyNest is a web-based general store management website designed to help custo
 | Vercel | Deployment |
 | Git & GitHub | Version control |
 
-## Project Structure
-
-```text
-DailyNest/
-│
-├── public/
-│
-├── src/
-│   ├── App.jsx
-│   ├── App.css
-│   ├── main.jsx
-│   ├── index.css
-│   ├── firebase.js
-│   │
-│   ├── CustomerHome.jsx
-│   ├── CustomerHome.css
-│   │
-│   ├── ProductManagement.jsx
-│   ├── ProductManagement.css
-│   │
-│   ├── RestockManagement.jsx
-│   ├── RestockManagement.css
-│   │
-│   ├── ShopDetails.jsx
-│   └── ShopDetails.css
-│
-├── index.html
-├── package.json
-└── README.md
-```
-
-## Run Locally
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/krishnapriya609/DailyNest.git
-```
-
-### 2. Open the project folder
-
-```bash
-cd DailyNest
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Open the local URL displayed in your terminal, usually:
-
-```text
-http://localhost:5173/
-```
-
-## Firebase Configuration
-
-DailyNest uses Firebase Authentication and Cloud Firestore.
-
-To run your own instance:
-
-1. Create a Firebase project.
-2. Register a web application.
-3. Enable Email/Password Authentication.
-4. Create a Cloud Firestore database.
-5. Configure the Firebase connection in `src/firebase.js`.
-6. Set appropriate Firestore security rules.
-
-**Security Note:** Do not upload private credentials or service account keys to GitHub. Use environment variables for configuration values when appropriate, and enforce admin permissions through Firestore security rules.
 
 ## Future Improvements
 
@@ -137,11 +60,5 @@ To run your own instance:
 ## Author
 
 **Krishnapriya A R**
-
-BTech Computer Science and Engineering Student
-
-GitHub: [@krishnapriya609](https://github.com/krishnapriya609)
-
----
 
 *DailyNest – Everything You Need, Every Day.*
