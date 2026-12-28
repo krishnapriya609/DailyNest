@@ -1,0 +1,91 @@
+
+.shop-details-section {
+  margin-top: 35px;
+  padding: 25px;
+  background: white;
+  border: 1px solid #dcefe3;
+  border-radius: 14px;
+}
+
+.shop-details-section h2 {
+  color: #245b40;
+  margin-bottom: 8px;
+}
+
+.shop-details-section > p {
+  color: #718579;
+  margin-bottom: 22px;
+}
+
+.shop-details-section form h3 {
+  color: #347b55;
+  margin: 25px 0 15px;
+}
+
+.shop-details-section form > label {
+  display: block;
+  margin: 13px 0 7px;
+  color: #315b43;
+  font-weight: 600;
+}
+
+.shop-details-section form > input,
+.shop-details-section textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c9dfd1;
+  border-radius: 8px;
+  outline-color: #4c9b70;
+}
+
+.shop-details-section textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.shop-hours-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 13px 0;
+  border-bottom: 1px solid #e5eee8;
+}
+
+.shop-hours-row strong {
+  min-width: 100px;
+  color: #315b43;
+}
+
+.shop-hours-row input[type="time"] {
+  padding: 9px;
+  border: 1px solid #c9dfd1;
+  border-radius: 7px;
+}
+
+.closed-option {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #718579;
+}
+
+.shop-details-section form > button {
+  margin-top: 22px;
+  padding: 13px 22px;
+  background: #347b55;
+  color: white;
+  border: none;
+  border-radius: 8px;
+}
+
+.shop-message {
+  margin-top: 15px;
+  color: #27804c;
+}
+
+@media (max-width: 600px) {
+  .shop-hours-row {
+    align-items: flex-start;
+  }
+}

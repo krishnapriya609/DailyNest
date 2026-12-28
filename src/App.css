@@ -1,0 +1,266 @@
+
+/* Login page */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #e5f8ed, #f8fff9);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px 35px;
+  background: white;
+  border: 1px solid #d4ebdc;
+  border-radius: 20px;
+  box-shadow: 0 10px 35px rgba(35, 90, 60, 0.10);
+  text-align: center;
+}
+
+.logo {
+  color: #16845a;
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.tagline {
+  margin-top: 8px;
+  color: #799386;
+  font-size: 13px;
+}
+
+.store-icon {
+  font-size: 48px;
+  margin: 25px 0 12px;
+}
+
+.login-card h1 {
+  font-size: 25px;
+  color: #245c43;
+}
+
+.subtitle {
+  margin: 10px 0 25px;
+  color: #84968b;
+  font-size: 14px;
+}
+
+.login-card form {
+  text-align: left;
+}
+
+.login-card label {
+  display: block;
+  margin: 15px 0 8px;
+  color: #315d45;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cfe5d6;
+  border-radius: 9px;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-card input:focus {
+  border-color: #249c6b;
+  box-shadow: 0 0 0 3px rgba(36, 156, 107, 0.10);
+}
+
+.login-card form button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 25px;
+  background: #16845a;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.login-card form button:hover {
+  background: #116b49;
+}
+
+.login-card form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.error {
+  margin-top: 12px;
+  color: #d93636;
+  font-size: 13px;
+}
+
+.footer-text {
+  margin-top: 25px;
+  color: #8a9b90;
+  font-size: 12px;
+}
+
+/* Admin dashboard */
+
+.dashboard {
+  min-height: 100vh;
+  background: #f5fff8;
+}
+
+.navbar {
+  min-height: 75px;
+  padding: 15px 6%;
+  background: white;
+  border-bottom: 1px solid #dcefe2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar h2 {
+  color: #16845a;
+  font-size: 27px;
+}
+
+.logout-btn {
+  padding: 10px 20px;
+  background: #e7f6ec;
+  color: #16845a;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.dashboard-content {
+  max-width: 1100px;
+  margin: 45px auto;
+  padding: 0 25px;
+}
+
+.dashboard-content h1 {
+  color: #245c43;
+  margin-bottom: 10px;
+}
+
+.dashboard-content > p {
+  color: #7b9384;
+  margin-bottom: 30px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dashboard-card {
+  background: white;
+  border: 1px solid #dcefe2;
+  border-radius: 14px;
+  padding: 28px;
+  min-height: 140px;
+}
+
+.dashboard-card h3 {
+  color: #16845a;
+  margin-bottom: 12px;
+}
+
+.dashboard-card p {
+  color: #7b9384;
+  line-height: 1.6;
+}
+
+/* Mobile responsive layout */
+
+@media (max-width: 600px) {
+  .login-card {
+    padding: 30px 22px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-content {
+    margin-top: 30px;
+  }
+}
+
+.back-to-store {
+  display: block;
+  margin: 0 auto 15px;
+  padding: 8px 14px;
+  background: transparent;
+  border: 1px solid #c9dfd1;
+  color: #347b55;
+  border-radius: 7px;
+}
+
+
+/* Dashboard Cards */
+.dashboard-card {
+  width: 100%;
+  text-align: left;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.25s ease;
+  border: 1px solid #d9eadf;
+  background: white;
+  border-radius: 12px;
+  padding: 25px;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(40, 90, 60, 0.12);
+  border-color: #70b58b;
+}
+
+.dashboard-card h3 {
+  color: #246044;
+  margin-bottom: 12px;
+}
+
+.dashboard-card p {
+  color: #65776a;
+  margin-bottom: 15px;
+}
+
+.dashboard-card span {
+  color: #26764d;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+/* Back to Dashboard Button */
+.admin-back-btn {
+  background: #26764d;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.admin-back-btn:hover {
+  background: #195638;
+}
+
+/* Button keyboard accessibility */
+.dashboard-card:focus-visible,
+.admin-back-btn:focus-visible {
+  outline: 3px solid #70b58b;
+  outline-offset: 3px;
+}
